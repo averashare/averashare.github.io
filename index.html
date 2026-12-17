@@ -15,12 +15,13 @@ nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}nav button{background
 </style></head><body>
 <header><img src="logo.jpg" alt=""><b>এভেরা মার্ট – শেয়ারহোল্ডার পোর্টাল</b><span id="who"></span> <button id="bell" class="np" data-a="nt" hidden>🔔 <span id="bc"></span></button> <div id="mn" class="np" hidden style="position:relative"><button data-a="mn" aria-label="মেনু" style="font-size:20px;line-height:1;padding:6px 12px;background:#eef4f9;color:var(--t)">⋮</button><div id="mm" hidden style="position:absolute;right:0;top:44px;z-index:20;min-width:170px;padding:6px;background:#fff;border:1px solid #cde;border-radius:10px;box-shadow:0 4px 14px #0003"><button data-a="inst">অ্যাপ ইনস্টল করুন</button><button data-a="pw">পাসওয়ার্ড বদল</button><button data-a="out">লগআউট</button></div></div></header>
 <main id="m"></main>
-<footer id="ver" hidden style="text-align:center;font-size:.85em;color:#6b7f90;padding:14px" class="np"><details style="display:inline-block;text-align:left"><summary>সংস্করণ ২.১৪.০ · ২৬ নভেম্বর ২০২৬</summary>
+<footer id="ver" hidden style="text-align:center;font-size:.85em;color:#6b7f90;padding:14px" class="np"><details style="display:inline-block;text-align:left"><summary>সংস্করণ ২.১৫.১ · ১৬ ডিসেম্বর ২০২৬</summary>
+<b>২.১৫.০</b><ul style="margin:4px 0;padding-left:18px"><li>হিসাব মাস: ১ তারিখ থেকে মাসের শেষ তারিখ</li></ul>
 <b>২.১৪.০</b><ul style="margin:4px 0;padding-left:18px"><li>"মাসওয়ারি জমা" ট্যাবে তারিখ থেকে তারিখ পর্যন্ত জমা (নিজের তারিখ বা তৈরি তালিকা), ধরন, মাধ্যম, অ্যাকাউন্ট ও সদস্য অনুযায়ী</li></ul>
-<b>২.১৩.০</b><ul style="margin:4px 0;padding-left:18px"><li>"মাসওয়ারি জমা" ট্যাব: প্রতি চক্র বা ক্যালেন্ডার মাসে কত জমা উঠেছে, মাসিক/বিশেষ/ভর্তি ফি আলাদা ও মোট, নগদ-ব্যাংক-মোবাইল-চেক অনুযায়ীও</li></ul>
-<b>২.১২.০</b><ul style="margin:4px 0;padding-left:18px"><li>"কে কত দিয়েছেন" ট্যাব: সব সদস্য × সব চক্রের টাকার ছক (মাসিক, বিশেষ, ভর্তি ফি, উত্তোলন), মোটসহ</li></ul>
+<b>২.১৩.০</b><ul style="margin:4px 0;padding-left:18px"><li>"মাসওয়ারি জমা" ট্যাব: প্রতি মাস বা ক্যালেন্ডার মাসে কত জমা উঠেছে, মাসিক/বিশেষ/ভর্তি ফি আলাদা ও মোট, নগদ-ব্যাংক-মোবাইল-চেক অনুযায়ীও</li></ul>
+<b>২.১২.০</b><ul style="margin:4px 0;padding-left:18px"><li>"কে কত দিয়েছেন" ট্যাব: সব সদস্য × সব মাসের টাকার ছক (মাসিক, বিশেষ, ভর্তি ফি, উত্তোলন), মোটসহ</li></ul>
 <b>২.১১.০</b><ul style="margin:4px 0;padding-left:18px"><li>"মিলকরণ" ট্যাব: সদস্যভিত্তিক মোট, সন্দেহজনক এন্ট্রি চিহ্নিত এবং এক্সেলের সাথে অমিল ধরার তুলনা</li></ul>
-<b>২.১০.০</b><ul style="margin:4px 0;padding-left:18px"><li>"বকেয়া তালিকা" ট্যাব: চক্র অনুযায়ী কে মাসিক সঞ্চয় ও ভর্তি ফি দিয়েছেন বা বাকি, কল ও হোয়াটসঅ্যাপের লিংকসহ</li><li>ড্যাশবোর্ডে "মোট প্রাপ্ত টাকা (সঞ্চয় + ভর্তি ফি)" কার্ড</li></ul>
+<b>২.১০.০</b><ul style="margin:4px 0;padding-left:18px"><li>"বকেয়া তালিকা" ট্যাব: মাস অনুযায়ী কে মাসিক সঞ্চয় ও ভর্তি ফি দিয়েছেন বা বাকি, কল ও হোয়াটসঅ্যাপের লিংকসহ</li><li>ড্যাশবোর্ডে "মোট প্রাপ্ত টাকা (সঞ্চয় + ভর্তি ফি)" কার্ড</li></ul>
 <b>২.৯.০</b><ul style="margin:4px 0;padding-left:18px"><li>"ভর্তি ফি" ধরন: সদস্যের মূলধন বা লভ্যাংশে ধরা হয় না, কোম্পানির আয় হিসেবে ড্যাশবোর্ড ও খাতায় আলাদা দেখায়</li></ul>
 <b>২.৮.১</b><ul style="margin:4px 0;padding-left:18px"><li>গিটহাব ও Netlify দুই জায়গার জন্য একই ফাইলের সেট (নিরাপত্তা-সেটিং ফাইলসহ)</li></ul>
 <b>২.৮.০</b><ul style="margin:4px 0;padding-left:18px"><li>চেক নম্বরের আলাদা ঘর (মাধ্যম চেক হলে বাধ্যতামূলক)</li><li>"কোম্পানির খরচ" ট্যাব: প্রাপক, বাবদ, পরিমাণ, মাধ্যম, ব্যাংক, চেক নম্বর সহ খাতা ও PDF</li></ul>
@@ -29,8 +30,8 @@ nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}nav button{background
 <b>২.৬.০</b><ul style="margin:4px 0;padding-left:18px"><li>অ্যাডমিন সদস্যের পাসওয়ার্ড রিসেট করতে পারেন (সদস্য তালিকায় বোতাম)</li><li>বন্ধ সদস্য তালিকায় কাটা দাগে দেখায়</li></ul>
 <b>২.৫.৩</b><ul style="margin:4px 0;padding-left:18px"><li>মোবাইলে ⋮ মেনু ও হেডার ঠিক জায়গায়, তালিকার লেখা কাটা পড়ে না</li></ul>
 <b>২.৫.২</b><ul style="margin:4px 0;padding-left:18px"><li>পাসওয়ার্ড বদল ও লগআউট ডানের ⋮ মেনুতে</li></ul>
-<b>২.৫.১</b><ul style="margin:4px 0;padding-left:18px"><li>চক্র ক্লোজিংয়ের ডাটাবেস কোড সরল ও সংশোধিত</li></ul>
-<b>২.৫.০</b><ul style="margin:4px 0;padding-left:18px"><li>হিসাব-চক্র: প্রতি মাসের ১৬ তারিখ থেকে পরের মাসের ১৫ তারিখ, নাম শুরুর মাস অনুযায়ী</li><li>১৫ তারিখে ক্লোজিং, ক্লোজ হওয়া চক্রে এন্ট্রি বন্ধ (তালা), শুধু অ্যাডমিন চক্র খুলতে পারেন</li><li>খাতা, লভ্যাংশ তালিকা চক্র অনুযায়ী</li></ul>
+<b>২.৫.১</b><ul style="margin:4px 0;padding-left:18px"><li>মাস ক্লোজিংয়ের ডাটাবেস কোড সরল ও সংশোধিত</li></ul>
+<b>২.৫.০</b><ul style="margin:4px 0;padding-left:18px"><li>হিসাব-মাস: প্রতি মাসের ১ তারিখ থেকে শেষ তারিখ</li><li>মাসের শেষ তারিখে ক্লোজিং, ক্লোজ হওয়া মাসে এন্ট্রি বন্ধ (তালা), শুধু অ্যাডমিন মাস খুলতে পারেন</li><li>খাতা, লভ্যাংশ তালিকা মাস অনুযায়ী</li></ul>
 <b>২.৪.০</b><ul style="margin:4px 0;padding-left:18px"><li>"লেনদেনের খাতা": মাস, সদস্য, ধরন ও মাধ্যম অনুযায়ী ছেঁকে সব লেনদেন, সারাংশ ও PDF</li><li>ব্যাকআপ-রিস্টোরে ম্যানেজারের অনুমতি, অডিট ইতিহাস ও বার্তা পড়ার চিহ্ন যুক্ত</li></ul>
 <b>২.৩.১</b><ul style="margin:4px 0;padding-left:18px"><li>"ফর্ম" ট্যাব বাদ</li><li>"বার্তা পাঠান" পাতা পরিষ্কার</li></ul>
 <b>২.৩.০</b><ul style="margin:4px 0;padding-left:18px"><li>অ্যাডমিন ড্যাশবোর্ড: সবার সম্মিলিত হিসাব, মাধ্যম ও অ্যাকাউন্ট অনুযায়ী</li><li>জমা-উত্তোলনে মাধ্যম (নগদ/ব্যাংক/মোবাইল/চেক) বাধ্যতামূলক</li><li>অ্যাডমিন-ম্যানেজারের নামে লেনদেন বন্ধ</li><li>ফাইল আপলোড বাদ, সদস্যের বিস্তারিত তথ্য সংরক্ষণ</li><li>ডেটা মোছা আটকানোর অতিরিক্ত সুরক্ষা, মোবাইল-বান্ধব নকশা</li></ul>
